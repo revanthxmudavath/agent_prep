@@ -1,0 +1,79 @@
+[
+  {
+    "sequence": 1,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "run_started",
+    "payload": {}
+  },
+  {
+    "sequence": 2,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "user",
+      "has_content": true
+    }
+  },
+  {
+    "sequence": 3,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "model_call_started",
+    "payload": {
+      "model_call": 1
+    }
+  },
+  {
+    "sequence": 4,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "model_decision",
+    "payload": {
+      "kind": "tool_call",
+      "tool_name": "always_fails",
+      "tool_call_id": "call_005"
+    }
+  },
+  {
+    "sequence": 5,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "assistant",
+      "has_content": false,
+      "tool_name": "always_fails"
+    }
+  },
+  {
+    "sequence": 6,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "tool_validation_started",
+    "payload": {
+      "tool_name": "always_fails"
+    }
+  },
+  {
+    "sequence": 7,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "tool_execution_started",
+    "payload": {
+      "tool_name": "always_fails"
+    }
+  },
+  {
+    "sequence": 8,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "tool_execution_failed",
+    "payload": {
+      "tool_name": "always_fails",
+      "error_type": "RuntimeError"
+    }
+  },
+  {
+    "sequence": 9,
+    "timestamp": "2026-08-10T19:07:03.005752Z",
+    "event_type": "run_finished",
+    "payload": {
+      "status": "failed",
+      "error_code": "tool_execution_error"
+    }
+  }
+]

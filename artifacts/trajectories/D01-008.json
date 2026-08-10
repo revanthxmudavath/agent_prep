@@ -1,0 +1,60 @@
+[
+  {
+    "sequence": 1,
+    "timestamp": "2026-08-10T19:07:03.052755Z",
+    "event_type": "run_started",
+    "payload": {}
+  },
+  {
+    "sequence": 2,
+    "timestamp": "2026-08-10T19:07:03.052755Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "user",
+      "has_content": true
+    }
+  },
+  {
+    "sequence": 3,
+    "timestamp": "2026-08-10T19:07:03.052755Z",
+    "event_type": "model_call_started",
+    "payload": {
+      "model_call": 1
+    }
+  },
+  {
+    "sequence": 4,
+    "timestamp": "2026-08-10T19:07:03.052755Z",
+    "event_type": "model_decision",
+    "payload": {
+      "kind": "final",
+      "content_length": 25
+    }
+  },
+  {
+    "sequence": 5,
+    "timestamp": "2026-08-10T19:07:03.052755Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "assistant",
+      "has_content": true
+    }
+  },
+  {
+    "sequence": 6,
+    "timestamp": "2026-08-10T19:07:03.052755Z",
+    "event_type": "final_answer",
+    "payload": {
+      "content_length": 25
+    }
+  },
+  {
+    "sequence": 7,
+    "timestamp": "2026-08-10T19:07:03.052755Z",
+    "event_type": "run_finished",
+    "payload": {
+      "status": "completed",
+      "error_code": null
+    }
+  }
+]

@@ -5,14 +5,22 @@ from .tools import TOOL_DEFINITIONS
 
 
 class ScriptedModel:
-    def __init__(self, decisions: list[ModelDecision]):
+    def __init__(
+        self,
+        decisions: list[ModelDecision],
+    ) -> None:
         self._decisions = iter(decisions)
 
-    def generate(self, messages: list[Message]) -> ModelDecision:
+    def generate(
+        self,
+        messages: list[Message],
+    ) -> ModelDecision:
         try:
             return next(self._decisions)
-        except StopIteration:
-            raise RuntimeError("No more scripted decisions available.")
+        except StopIteration as exc:
+            raise RuntimeError(
+                "Model script exhausted"
+            ) from exc
 
 
 class FakeToolEnvironment:
@@ -24,14 +32,20 @@ class FakeToolEnvironment:
         call: ToolCall,
     ) -> dict[str, Any]:
         definition = TOOL_DEFINITIONS[call.name]
-        validated = definition.arguments_model.model_validate(
-            call.arguments
+
+        validated = (
+            definition.arguments_model.model_validate(
+                call.arguments
+            )
         )
+
         return validated.model_dump()
 
-    def execute(self, call: ToolCall) -> dict: 
-        definition = TOOL_DEFINITIONS.get(call.name)
+    def execute(
+        self,
+        call: ToolCall,
+        arguments: dict[str, Any],
+    ) -> dict[str, Any]:
+        definition = TOOL_DEFINITIONS[call.name]
 
-        validation_arguments = definition.arguments_model.model_validate(call.arguments)
-
-        return definition.function(**validation_arguments.model_dump())
+        return definition.function(**arguments)

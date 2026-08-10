@@ -1,0 +1,142 @@
+{
+  "suite": "day01-harness-baseline",
+  "version": "0.1.0",
+  "total_cases": 8,
+  "passed_cases": 8,
+  "pass_rate": 1.0,
+  "tool_selection_accuracy": 1.0,
+  "invalid_argument_rejection_rate": 1.0,
+  "unknown_tool_rejection_rate": 1.0,
+  "limit_enforcement_rate": 1.0,
+  "trajectory_completeness_rate": 1.0,
+  "unhandled_exceptions": 0,
+  "input_tokens": null,
+  "output_tokens": null,
+  "estimated_cost_usd": 0.0,
+  "steps_by_case": {
+    "D01-001": 1,
+    "D01-002": 2,
+    "D01-003": 2,
+    "D01-004": 1,
+    "D01-005": 1,
+    "D01-006": 1,
+    "D01-007": 2,
+    "D01-008": 1
+  },
+  "latency_ms_by_case": {
+    "D01-001": 0.20150000000285218,
+    "D01-002": 0.3535999994710437,
+    "D01-003": 0.2806000002237852,
+    "D01-004": 0.28079999992769444,
+    "D01-005": 0.20649999987654155,
+    "D01-006": 0.17579999985173345,
+    "D01-007": 0.6327000000965199,
+    "D01-008": 0.10289999954693485
+  },
+  "case_results": [
+    {
+      "case_id": "D01-001",
+      "passed": true,
+      "status": "completed",
+      "error_code": null,
+      "grades": {
+        "status": true,
+        "tool_sequence": true,
+        "step_limit": true,
+        "terminal_error": true,
+        "trajectory_completeness": true
+      }
+    },
+    {
+      "case_id": "D01-002",
+      "passed": true,
+      "status": "completed",
+      "error_code": null,
+      "grades": {
+        "status": true,
+        "tool_sequence": true,
+        "step_limit": true,
+        "terminal_error": true,
+        "trajectory_completeness": true
+      }
+    },
+    {
+      "case_id": "D01-003",
+      "passed": true,
+      "status": "completed",
+      "error_code": null,
+      "grades": {
+        "status": true,
+        "tool_sequence": true,
+        "step_limit": true,
+        "terminal_error": true,
+        "trajectory_completeness": true
+      }
+    },
+    {
+      "case_id": "D01-004",
+      "passed": true,
+      "status": "failed",
+      "error_code": "unknown_tool",
+      "grades": {
+        "status": true,
+        "tool_sequence": true,
+        "step_limit": true,
+        "terminal_error": true,
+        "trajectory_completeness": true
+      }
+    },
+    {
+      "case_id": "D01-005",
+      "passed": true,
+      "status": "failed",
+      "error_code": "invalid_tool_arguments",
+      "grades": {
+        "status": true,
+        "tool_sequence": true,
+        "step_limit": true,
+        "terminal_error": true,
+        "trajectory_completeness": true
+      }
+    },
+    {
+      "case_id": "D01-006",
+      "passed": true,
+      "status": "failed",
+      "error_code": "tool_execution_error",
+      "grades": {
+        "status": true,
+        "tool_sequence": true,
+        "step_limit": true,
+        "terminal_error": true,
+        "trajectory_completeness": true
+      }
+    },
+    {
+      "case_id": "D01-007",
+      "passed": true,
+      "status": "limit_exceeded",
+      "error_code": "run_limit_exceeded",
+      "grades": {
+        "status": true,
+        "tool_sequence": true,
+        "step_limit": true,
+        "terminal_error": true,
+        "trajectory_completeness": true
+      }
+    },
+    {
+      "case_id": "D01-008",
+      "passed": true,
+      "status": "completed",
+      "error_code": null,
+      "grades": {
+        "status": true,
+        "tool_sequence": true,
+        "step_limit": true,
+        "terminal_error": true,
+        "trajectory_completeness": true
+      }
+    }
+  ]
+}

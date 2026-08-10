@@ -1,0 +1,71 @@
+[
+  {
+    "sequence": 1,
+    "timestamp": "2026-08-10T19:07:02.966753Z",
+    "event_type": "run_started",
+    "payload": {}
+  },
+  {
+    "sequence": 2,
+    "timestamp": "2026-08-10T19:07:02.966753Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "user",
+      "has_content": true
+    }
+  },
+  {
+    "sequence": 3,
+    "timestamp": "2026-08-10T19:07:02.966753Z",
+    "event_type": "model_call_started",
+    "payload": {
+      "model_call": 1
+    }
+  },
+  {
+    "sequence": 4,
+    "timestamp": "2026-08-10T19:07:02.967756Z",
+    "event_type": "model_decision",
+    "payload": {
+      "kind": "tool_call",
+      "tool_name": "unknown_tool",
+      "tool_call_id": "call_003"
+    }
+  },
+  {
+    "sequence": 5,
+    "timestamp": "2026-08-10T19:07:02.967756Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "assistant",
+      "has_content": false,
+      "tool_name": "unknown_tool"
+    }
+  },
+  {
+    "sequence": 6,
+    "timestamp": "2026-08-10T19:07:02.967756Z",
+    "event_type": "tool_validation_started",
+    "payload": {
+      "tool_name": "unknown_tool"
+    }
+  },
+  {
+    "sequence": 7,
+    "timestamp": "2026-08-10T19:07:02.967756Z",
+    "event_type": "tool_validation_failed",
+    "payload": {
+      "tool_name": "unknown_tool",
+      "reason": "unknown_tool"
+    }
+  },
+  {
+    "sequence": 8,
+    "timestamp": "2026-08-10T19:07:02.967756Z",
+    "event_type": "run_finished",
+    "payload": {
+      "status": "failed",
+      "error_code": "unknown_tool"
+    }
+  }
+]

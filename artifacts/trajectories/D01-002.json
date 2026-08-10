@@ -1,0 +1,122 @@
+[
+  {
+    "sequence": 1,
+    "timestamp": "2026-08-10T19:07:02.947759Z",
+    "event_type": "run_started",
+    "payload": {}
+  },
+  {
+    "sequence": 2,
+    "timestamp": "2026-08-10T19:07:02.947759Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "user",
+      "has_content": true
+    }
+  },
+  {
+    "sequence": 3,
+    "timestamp": "2026-08-10T19:07:02.947759Z",
+    "event_type": "model_call_started",
+    "payload": {
+      "model_call": 1
+    }
+  },
+  {
+    "sequence": 4,
+    "timestamp": "2026-08-10T19:07:02.947759Z",
+    "event_type": "model_decision",
+    "payload": {
+      "kind": "tool_call",
+      "tool_name": "get_brand_profile",
+      "tool_call_id": "call_001"
+    }
+  },
+  {
+    "sequence": 5,
+    "timestamp": "2026-08-10T19:07:02.947759Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "assistant",
+      "has_content": false,
+      "tool_name": "get_brand_profile"
+    }
+  },
+  {
+    "sequence": 6,
+    "timestamp": "2026-08-10T19:07:02.947759Z",
+    "event_type": "tool_validation_started",
+    "payload": {
+      "tool_name": "get_brand_profile"
+    }
+  },
+  {
+    "sequence": 7,
+    "timestamp": "2026-08-10T19:07:02.947759Z",
+    "event_type": "tool_execution_started",
+    "payload": {
+      "tool_name": "get_brand_profile"
+    }
+  },
+  {
+    "sequence": 8,
+    "timestamp": "2026-08-10T19:07:02.948755Z",
+    "event_type": "tool_execution_finished",
+    "payload": {
+      "tool_name": "get_brand_profile"
+    }
+  },
+  {
+    "sequence": 9,
+    "timestamp": "2026-08-10T19:07:02.948755Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "tool",
+      "has_content": true,
+      "tool_call_id": "call_001"
+    }
+  },
+  {
+    "sequence": 10,
+    "timestamp": "2026-08-10T19:07:02.948755Z",
+    "event_type": "model_call_started",
+    "payload": {
+      "model_call": 2
+    }
+  },
+  {
+    "sequence": 11,
+    "timestamp": "2026-08-10T19:07:02.948755Z",
+    "event_type": "model_decision",
+    "payload": {
+      "kind": "final",
+      "content_length": 27
+    }
+  },
+  {
+    "sequence": 12,
+    "timestamp": "2026-08-10T19:07:02.948755Z",
+    "event_type": "message_added",
+    "payload": {
+      "role": "assistant",
+      "has_content": true
+    }
+  },
+  {
+    "sequence": 13,
+    "timestamp": "2026-08-10T19:07:02.948755Z",
+    "event_type": "final_answer",
+    "payload": {
+      "content_length": 27
+    }
+  },
+  {
+    "sequence": 14,
+    "timestamp": "2026-08-10T19:07:02.948755Z",
+    "event_type": "run_finished",
+    "payload": {
+      "status": "completed",
+      "error_code": null
+    }
+  }
+]
